@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas Arena — Football Pitch Booking (Demo)</title><meta name="description" content="Interactive demo: book a football pitch by date, time slot and pitch size."><link rel="stylesheet" href="styles.css"></head><body>
+<header><nav><a class="logo" href="../">← Atlas Web</a><strong>Atlas Arena</strong><span class="demo">Demo</span></nav>
+<div class="hero"><h1>Book your pitch in minutes.</h1><p>Choose your pitch, date and kick-off time. Transparent pricing, instant demo confirmation.</p></div></header>
+<main>
+<section class="panel"><h2>1 · Choose your pitch</h2><div id="pitches" class="pitches"></div>
+<h2>2 · Pick a date</h2><input type="date" id="date">
+<h2>3 · Pick a time slot</h2><div id="slots" class="slots"></div>
+<h2>4 · Duration</h2><div class="dur"><button data-h="1" class="active">1 hour</button><button data-h="1.5">1.5 hours</button><button data-h="2">2 hours</button></div>
+<label class="name">Team / your name<input id="name" placeholder="e.g. Atlas FC"></label></section>
+<aside class="summary"><h2>Your booking</h2><dl><dt>Pitch</dt><dd id="sPitch">—</dd><dt>Date</dt><dd id="sDate">—</dd><dt>Time</dt><dd id="sTime">—</dd><dt>Duration</dt><dd id="sDur">1 hour</dd><dt class="total">Total</dt><dd class="total" id="sTotal">—</dd></dl>
+<button id="confirm" class="cta" disabled>Confirm demo booking</button>
+<div id="result" class="result" hidden></div>
+<p class="note">Demo only — no real reservation or payment is made. Bookings are saved in your browser.</p></aside>
+</main><footer>Atlas Arena · Interactive demo by Atlas Web</footer>
+<script src="script.js"></script></body></html>

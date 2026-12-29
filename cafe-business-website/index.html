@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Café Atlas — Coffee, Breakfast & Desserts (Demo)</title><meta name="description" content="Interactive demo café website with filterable menu and order basket."><link rel="stylesheet" href="styles.css"></head><body>
+<header><nav><a class="logo" href="../">← Atlas Web</a><strong>Café Atlas</strong><span class="demo">Demo</span><button id="basketBtn" class="basket-btn">Basket · <span id="basketCount">0</span></button></nav>
+<div class="hero"><h1>Slow mornings, great coffee.</h1><p>Fresh pastries, specialty coffee and a sunny terrace in the heart of the city. Browse the menu and build your order.</p><a class="btn" href="#menu">See the menu</a></div></header>
+<main>
+<section class="about"><div><h2>Welcome to Café Atlas</h2><p>A neighbourhood café demo website: warm design, clear menu, opening hours and contact details — everything a local business needs to turn visitors into customers.</p></div>
+<div class="hours"><h3>Opening hours</h3><p>Mon – Fri · 07:30 – 22:00<br>Sat – Sun · 08:00 – 23:00</p><h3>Find us</h3><p>12 Demo Avenue, Your City<br>hello@cafe-atlas.example</p></div></section>
+<section id="menu"><h2 class="menu-title">Our menu</h2><div id="filters" class="filters"></div><div id="items" class="items"></div></section>
+</main>
+<aside id="drawer" class="drawer" aria-hidden="true"><button id="closeDrawer" class="close">✕</button><h2>Your basket</h2><div id="basketItems"></div><div class="basket-total">Total <strong id="basketTotal">0 MAD</strong></div><button id="orderBtn" class="cta">Place demo order</button><p id="orderMsg" class="note"></p><p class="note">Demo only — no real order or payment is processed.</p></aside>
+<div id="overlay" class="overlay" hidden></div>
+<footer>Café Atlas · Interactive demo by Atlas Web</footer>
+<script src="script.js"></script></body></html>

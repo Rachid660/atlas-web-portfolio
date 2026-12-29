@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atlas Store — Online Shop (Demo)</title><meta name="description" content="Interactive demo online store with search, filters, cart and demo checkout."><link rel="stylesheet" href="styles.css"></head><body>
+<header><nav><a class="logo" href="../">← Atlas Web</a><strong>Atlas Store</strong><span class="demo">Demo</span><button id="cartBtn" class="cart-btn">Cart · <span id="cartCount">0</span></button></nav>
+<div class="hero"><h1>Everyday essentials, delivered.</h1><p>A working store demo: search, filter, add to cart and check out — no real payment, ever.</p></div></header>
+<main>
+<section class="toolbar"><input id="search" type="search" placeholder="Search products…"><div id="filters" class="filters"></div>
+<select id="sort"><option value="featured">Sort: Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="name">Name A–Z</option></select></section>
+<p id="count" class="count"></p><section id="products" class="products"></section>
+</main>
+<aside id="drawer" class="drawer" aria-hidden="true"><button id="closeDrawer" class="close">✕</button><h2>Your cart</h2><div id="cartItems"></div>
+<div class="line"><span>Subtotal</span><strong id="subtotal">0 MAD</strong></div>
+<div class="line"><span>Delivery</span><strong id="delivery">0 MAD</strong></div>
+<div class="line total"><span>Total</span><strong id="total">0 MAD</strong></div>
+<form id="checkout"><h3>Demo checkout</h3><input required placeholder="Full name"><input required placeholder="City"><input required placeholder="Phone (demo only)"><button class="cta" type="submit">Place demo order</button></form>
+<p id="orderMsg" class="note"></p><p class="note">Demo store — products are fictional and no payment is processed. Free delivery over 300 MAD.</p></aside>
+<div id="overlay" class="overlay" hidden></div>
+<footer>Atlas Store · Interactive demo by Atlas Web</footer>
+<script src="script.js"></script></body></html>
